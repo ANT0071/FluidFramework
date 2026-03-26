@@ -57,7 +57,7 @@
 		"eslint": "~8.55.0",
 		"fluid-framework": "workspace:~",
 		"mui": "^0.0.1",
-		"next": "^14.2.27",
+		"next": "^15.5.14",
 		"notistack": "^3.0.1",
 		"openai": "^4.67.3",
 		"react": "^18.3.1",
